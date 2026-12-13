@@ -22,7 +22,7 @@
         <div class="header__logo-container">
           <div class="header__logo-img-cont">
             <img
-              src="./assets/png/john-doe.png"
+              src="./assets/jpeg/Thomas-Cornwell.JPG"
               alt="Ram Maheshwari Logo Image"
               class="header__logo-img"
             />
@@ -91,13 +91,18 @@
       <div class="main-container">
         <div class="project-details__content">
           <div class="project-details__showcase-img-cont">
-            <video width="100%" height="100%" autoplay muted>
-			<source src="C:\Users\tgcor\OneDrive - Anglia Ruskin University\1. Not Get Tested\Portfolio\Dopefolio-main\assets\MP4\Dungeon Generator.mp4">
+            <video width="100%" height="100%" autoplay muted loop>
+			<source src="./assets/MP4/StartAndFinish.mp4">
 			</video>
           </div>
           <div class="project-details__content-main">
             <div class="project-details__desc">
               <h3 class="project-details__content-title">Project Overview</h3>
+			  <div class="project-details__showcase-img-cont">
+				<video width="100%" height="100%" autoplay muted loop>
+				<source src="./assets/MP4/Generation.mp4">
+				</video>
+			  </div>
               <p class="project-details__desc-para">
                 The random dungeon generator works by starting with a coordinate and then going in random direction by a random distance. This is done many times. 
 				This is to give an irregular wall, like and actual cave. All the corrdinates covered by this is made into a floor tile. Around the edge of the room 
@@ -111,11 +116,25 @@
 			  <p class="project-details__desc-para">
                 This process happens many times until there is a map is lots of rooms connected to eachother by corridors. There are different settings in the Unity inspector
 				to alter the range of the random distances and the amount of rooms created. This can make a variaty of different layouts. 
+              </p>	
+			  <p class="project-details__desc-para">
+                In the video above, the settings for the room sizes have been increased to make it look like one big connected dungeon rather than rooms and corridors, like the rest
+				of the videos. The same process happens, just the rooms engolf the corridors making one big area. 
               </p>
+			  <div class="project-details__showcase-img-cont">
+				<video width="100%" height="100%" autoplay muted loop>
+				<source src="./assets/MP4/CoinSpeed.mp4">
+				</video>
+			  </div>
 			  <p class="project-details__desc-para">
                 In each room created 5 random spaces in the room are selected to be coins and 3 other random spaces are selected to be chests. It is made sure that all coins
 				and chest are accessable to the player, meaning that it isn't in a space that is boxed in. 
               </p>
+			  <div class="project-details__showcase-img-cont">
+				<video width="100%" height="100%" autoplay muted loop>
+				<source src="./assets/MP4/Pathfinding.mp4">
+				</video>
+			  </div>
 			  <p class="project-details__desc-para">
                 The Ai uses the A* path finding algorithm to find the quickest path to the player. Once the route is found, a force is applied in the direction
 				of the next space to go to, from the algorithm. This gives the Ai a sliding affect, as well as making it fast in a striaght line. 
