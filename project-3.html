@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Case Study of Project 3</title>
+    <title>Battle Ships</title>
     <meta name="description" content="Case study page of Project" />
 
     <link rel="stylesheet" href="css/style.css" />
@@ -22,12 +22,12 @@
         <div class="header__logo-container">
           <div class="header__logo-img-cont">
             <img
-              src="./assets/png/john-doe.png"
-              alt="Ram Maheshwari Logo Image"
+              src="./assets/jpeg/Thomas-Cornwell Photo.jpg"
+              alt="Thomas Cornwell Image"
               class="header__logo-img"
             />
           </div>
-          <span class="header__logo-sub">John Doe</span>
+          <span class="header__logo-sub">Thomas Cornwell</span>
         </div>
         <div class="header__main">
           <ul class="header__links">
@@ -41,9 +41,6 @@
               <a href="./index.html#projects" class="header__link">
                 Projects
               </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#contact" class="header__link"> Contact </a>
             </li>
           </ul>
           <div class="header__main-ham-menu-cont">
@@ -74,26 +71,19 @@
             <li class="header__sm-menu-link">
               <a href="./index.html#projects"> Projects </a>
             </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#contact"> Contact </a>
-            </li>
           </ul>
         </div>
       </div>
     </header>
     <section class="project-cs-hero">
       <div class="project-cs-hero__content">
-        <h1 class="heading-primary">Project 3</h1>
+        <h1 class="heading-primary">Battle Ships</h1>
         <div class="project-cs-hero__info">
           <p class="text-primary">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            in numquam incidunt earum quaerat cum fuga, atque similique natus
-            nobis sit.
+            This is the classic battle ships board game but in a text based version. It was a solo project and 
+			made entirely in visual studio C++. The Ai has the game logic of tactics I found online. There are a few 
+			customisation options at the start as well. 
           </p>
-        </div>
-        <div class="project-cs-hero__cta">
-          <a href="#" class="btn btn--bg" target="_blank">Live Link</a>
         </div>
       </div>
     </section>
@@ -110,54 +100,67 @@
           <div class="project-details__content-main">
             <div class="project-details__desc">
               <h3 class="project-details__content-title">Project Overview</h3>
+			    <div class="project-details__showcase-img-cont">
+				  <video width="100%" height="100%" autoplay muted loop>
+				  <source src="./assets/Customisation.mp4">
+				  </video>
+				</div>
               <p class="project-details__desc-para">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque
-                alias tenetur minus quaerat aliquid, aut provident blanditiis,
-                deleniti aspernatur ipsam eaque veniam voluptatem corporis vitae
-                mollitia laborum corrupti ullam rem. Lorem ipsum dolor sit amet
-                consectetur adipisicing elit. Neque alias tenetur minus quaerat
-                aliquid, aut provident blanditiis, deleniti aspernatur ipsam
-                eaque veniam voluptatem corporis vitae mollitia laborum corrupti
-                ullam rem?
+                At the start of the game you enter your name. You then have the option to customise the names 
+				of the ships. The ships can be called anything. The name goes after the title of the ship when the 
+				ship is referenced. If the player chooses not to give custom names the ships remain nameless. 
               </p>
-              <p class="project-details__desc-para">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque
-                alias tenetur minus quaerat aliquid, aut provident blanditiis,
-                deleniti aspernatur ipsam eaque veniam voluptatem corporis vitae
-                mollitia laborum corrupti ullam rem?
+			  <p class="project-details__desc-para">
+                The player then has to place all of their ships onto the grid one at a time. They first pick a position 
+				and then the orientation of the ship. The Ai does the same thing in the background, based off stratigic
+				tactics found online on where to place their ships. After all the ships have been placed the game begins.
+              </p>
+			  <p class="project-details__desc-para">
+                The Ai gets given a random name from a selection of names. The selection of names are some of the England Rugby 
+				team players that I quite like.
+              </p>
+              
+			  <p class="project-details__desc-para">
+                The key of the grid are the following: 
+              </p>
+			  <p class="project-details__desc-para">
+                Nothing happened here yet is a white '-'
+              </p>
+			  <p class="project-details__desc-para">
+                An incorrect guess is a grey 'x' 
+              </p>
+			  <p class="project-details__desc-para">
+                A correct guess is a red 'X'
+              </p>
+			  <p class="project-details__desc-para">
+                A sunken ship guess is a red '#'
+              </p>
+			  <p class="project-details__desc-para">
+                Your ship that hasn't been hit yet is a yellow '0'
+              </p>
+			  <div class="project-details__showcase-img-cont">
+				  <video width="100%" height="100%" autoplay muted loop>
+				  <source src="./assets/Customisation.mp4">
+				  </video>
+				</div>
+			  <p class="project-details__desc-para">
+                The player and Ai then take it in turns guessing positions on the baord. To do this the player has to type in 
+				a specific grid cooridinate. The Ai's method of picking a coordinate is picking an area with the lowest amount of 
+				guesses there and guesses a coordinate in that area. Obviously after a hit the Ai will keep guessing around that spot 
+				until the ship is sunk. The Ai can also only guess specific coordinates (unless trying to sink a ship), as guessing 
+				every other space is most efficient as you can still find every ship with half the amount of guesses. 
+              </p>
+			  <p class="project-details__desc-para">
+                This process happens until either the player or the Ai has sunk all of the oppositions ships. A big winner or loser 
+				screen will pop up when this happens. 
               </p>
             </div>
             <div class="project-details__tools-used">
               <h3 class="project-details__content-title">Tools Used</h3>
               <div class="skills">
-                <div class="skills__skill">HTML</div>
-                <div class="skills__skill">CSS</div>
-                <div class="skills__skill">JavaScript</div>
-                <div class="skills__skill">React</div>
-                <div class="skills__skill">SASS</div>
-                <div class="skills__skill">GIT</div>
-                <div class="skills__skill">Shopify</div>
-                <div class="skills__skill">Wordpress</div>
-                <div class="skills__skill">Google ADS</div>
-                <div class="skills__skill">Facebook Ads</div>
-                <div class="skills__skill">Android</div>
-                <div class="skills__skill">IOS</div>
+                <div class="skills__skill">C++</div>
+                <div class="skills__skill">Visual Studio</div>
               </div>
-            </div>
-            <div class="project-details__links">
-              <h3 class="project-details__content-title">See Live</h3>
-              <a
-                href="#"
-                class="btn btn--med btn--theme project-details__links-btn"
-                target="_blank"
-                >Live Link</a
-              >
-              <a
-                href="#"
-                class="btn btn--med btn--theme-inv project-details__links-btn"
-                target="_blank"
-                >Code Link</a
-              >
             </div>
           </div>
         </div>
@@ -209,10 +212,9 @@
             </div>
           </div>
           <div class="main-footer__row main-footer__row-2">
-            <h4 class="heading heading-sm text-lt">John Doe</h4>
+            <h4 class="heading heading-sm text-lt">Thoams Cornwell</h4>
             <p class="main-footer__short-desc">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit facilis
-              tempora explicabo quae quod deserunt
+              Computer Games Programmer
             </p>
           </div>
         </div>
